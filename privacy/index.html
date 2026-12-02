@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy, Built Around</title>
+<meta name="description" content="What Built Around collects on builtaround.ai and what we do with it.">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#15130F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Built Around">
+<meta property="og:title" content="Privacy, Built Around"><meta property="og:description" content="What Built Around collects on builtaround.ai and what we do with it.">
+<meta property="og:url" content="https://builtaround.ai/privacy/"><meta property="og:image" content="https://builtaround.ai/og-image.png">
+<link rel="canonical" href="https://builtaround.ai/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,700;112,800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500&display=swap">
+<link rel="stylesheet" href="/assets/pages.css">
+
+</head><body>
+<header class="site-head"><div class="wrap">
+  <a class="mark" href="/"><em>[</em> built around <em>]</em></a>
+  <a class="head-link" href="/guide/">Free AI guide</a>
+  <a class="head-link" href="/prompts/">Prompt Library</a>
+  <a class="cta-mini" href="/#start" data-track="header-to-start">Start yours</a>
+</div></header>
+<main class="guide">
+<div class="narrow">
+  <div class="top" style="padding-inline:0">
+    <p class="label">Last updated December 2, 2026</p>
+    <h1>Privacy</h1>
+    <p class="lede">What we collect on builtaround.ai, and what we do with it.</p>
+  </div>
+  <h2>What we collect</h2>
+  <ul>
+    <li><b>The free guide and newsletter.</b> Your email address, when you ask for the guide.</li>
+    <li><b>The Start yours form.</b> What you type into it: your name, your email, and what you tell us about your business.</li>
+  </ul>
+  <h2>What we do with it</h2>
+  <ul>
+    <li>We email you the guide and the Built Around newsletter. Every email has an unsubscribe link.</li>
+    <li>We reply to what you sent through the Start yours form.</li>
+    <li>We don't sell your information or share it with anyone for their own marketing.</li>
+  </ul>
+  <h2>Who handles it for us</h2>
+  <p>The newsletter is sent through beehiiv, which stores your email address and records whether an email was opened or a link was clicked. The Start yours form is delivered to us through Zapier. The site is hosted on GitHub Pages, which keeps standard server logs. The guide signup page loads a small beehiiv script that records where a signup came from, and our pages load their fonts from Google Fonts.</p>
+  <h2>Your choices</h2>
+  <p>You can unsubscribe from any email, and you can ask us to delete what we have about you by replying to any email from us or through the <a href="/#start">Start yours form</a>.</p>
+  <p>Built Around is currently operated by Grant Alexander Studio, 1 E Erie St, Suite 525-3212, Chicago, IL 60611.</p>
+  <div class="spacer"></div>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div><b>[ built around ]</b><p style="margin-top:6px;max-width:520px">AI systems for small businesses, built and maintained by a small business owner. Built Around is currently operated by Grant Alexander Studio.</p></div>
+  <p><a href="/guide/">Free AI guide</a> &nbsp;·&nbsp; <a href="/prompts/">Prompt Library</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy</a></p>
+</div></footer>
+<script>
+document.addEventListener('click',function(e){
+  var b=e.target.closest('.copy'); if(!b) return;
+  var t=b.parentNode.querySelector('.p-text'); if(!t) return;
+  var text=t.innerText.trim(), label=b.dataset.label||(b.dataset.label=b.textContent);
+  function done(){b.textContent='Copied';b.classList.add('done');setTimeout(function(){b.textContent=label;b.classList.remove('done')},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=text;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();a.setSelectionRange(0,text.length);try{document.execCommand('copy');done()}catch(_){b.textContent='Press and hold to copy'}document.body.removeChild(a)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done,fallback)}else{fallback()}
+});
+</script>
+
+</body></html>

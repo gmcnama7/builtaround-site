@@ -1110,6 +1110,22 @@ footer p{max-width:520px}
   .nav::-webkit-scrollbar{display:none}
   .nav a{padding:6px 8px;font-size:14.5px}
 }
+
+/* free guide button (Dec 2026) */
+.cta-guide{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--amber)}
+.cta-guide:hover{background:var(--amber-soft);filter:none}
+.cta-pair{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn.guide-dark{background:transparent;color:var(--pine-ink);box-shadow:inset 0 0 0 2px var(--amber)}
+.foot-links a{color:var(--pine-ink)}
+@media (max-width:1000px) and (min-width:861px){.nav a{padding:7px 7px}.site-head .wrap{gap:8px}}
+@media (max-width:860px){
+  .site-head .wrap{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"mark guide cta" "nav nav nav"}
+  .cta-guide{grid-area:guide}
+}
+@media (max-width:520px){
+  .site-head .wrap{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"mark cta" "guide guide" "nav nav"}
+  .cta-guide{text-align:center;padding:10px 14px;font-size:15px}
+}
 </style>
 
 <header class="site-head">
@@ -1122,6 +1138,7 @@ footer p{max-width:520px}
       <a href="#setup" data-nav="setup">Setup</a>
       <a href="#websites" data-nav="websites">Websites</a>
     </nav>
+    <a href="/guide/" class="cta-mini cta-guide">Get the free AI guide</a>
     <a href="#start" data-nav="start" class="cta-mini">Start yours</a>
   </div>
 </header>
@@ -1621,7 +1638,7 @@ footer p{max-width:520px}
   <section class="cta-band">
     <div class="wrap">
       <div><h2>The first conversation is the whole first step.</h2><p class="fine">Tell us about your business and we'll map what it could hand off.</p></div>
-      <a class="btn on-dark" href="#start">Start yours</a>
+      <div class="cta-pair"><a class="btn on-dark" href="#start">Start yours</a><a class="btn guide-dark" href="/guide/">Get the free AI guide</a></div>
     </div>
   </section>
 </div>
@@ -1840,6 +1857,7 @@ footer p{max-width:520px}
   <div class="wrap">
     <div><b>[ built around ]</b><p style="margin-top:6px">AI systems for small businesses, built and maintained by a small business owner. Built Around is currently operated by Grant Alexander Studio.</p></div>
     <p>Every example on this site is a made-up company with sample data, and labeled that way.</p>
+    <p class="foot-links"><a href="/guide/">Free AI guide</a> &nbsp;·&nbsp; <a href="/prompts/">Prompt Library</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy</a></p>
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>

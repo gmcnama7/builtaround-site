@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Everyday AI Guide, free from Built Around</title>
+<meta name="description" content="A free guide to getting better answers from AI at work and at home, with prompts you can copy.">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#15130F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Built Around">
+<meta property="og:title" content="The Everyday AI Guide, free from Built Around"><meta property="og:description" content="A free guide to getting better answers from AI at work and at home, with prompts you can copy.">
+<meta property="og:url" content="https://builtaround.ai/guide/"><meta property="og:image" content="https://builtaround.ai/og-image.png">
+<link rel="canonical" href="https://builtaround.ai/guide/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,700;112,800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500&display=swap">
+<link rel="stylesheet" href="/assets/pages.css">
+
+</head><body>
+<header class="site-head"><div class="wrap">
+  <a class="mark" href="/"><em>[</em> built around <em>]</em></a>
+  <a class="head-link" href="/guide/" aria-current="page">Free AI guide</a>
+  <a class="head-link" href="/prompts/">Prompt Library</a>
+  <a class="cta-mini" href="/#start" data-track="header-to-start">Start yours</a>
+</div></header>
+<main>
+<div class="wrap signup">
+  <div>
+    <p class="label">Free guide</p>
+    <h1>Get better answers from AI.</h1>
+    <p class="lede">The Everyday AI Guide shows you what to say, what to do when the first answer misses, and 7 uses worth trying at work and at home.</p>
+    <div class="formbox" id="signup-form">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="64027441-8133-4668-b267-5acbd4bd5cbd"></script>
+      <div id="already" hidden>
+        <p style="margin:0 0 12px"><b>You've already signed up on this device.</b> Your guide is ready whenever you want it.</p>
+        <a class="btn" href="/guide/read/" data-track="signup-already-to-guide">Read the guide</a>
+      </div>
+      <p id="noform" hidden style="margin:0"><b>The signup form didn't load.</b> An ad blocker may be hiding it. Turn it off for this page and reload.</p>
+      <p class="fine">Signing up sends the guide to your inbox and adds you to the Built Around newsletter. Unsubscribe anytime. <a href="/privacy/">Privacy</a></p>
+    </div>
+    <ul class="inside">
+      <li>The three things to tell AI before you hit enter</li>
+      <li>What to type when an answer is generic, wrong, or too long</li>
+      <li>When to keep a chat going and when to start a new one</li>
+      <li>Which model to pick, and how to make your usage last</li>
+    </ul>
+  </div>
+  <aside class="preview" aria-label="A preview from the guide">
+    <p class="label">One thing from the guide</p>
+    <h2>Got two estimates for the same job?</h2>
+    <p class="p-text">Here are two estimates for a bathroom remodel. Line them up and show me where they differ on scope, materials, timeline, and payment terms. For each difference, quote the exact wording from the estimate. Tell me which differences could explain the price gap, and give me three questions to ask each contractor.</p>
+    <p class="after">Paste both estimates below it and you'll see which differences could explain the price gap, the wording behind each one, and what to ask before you choose.</p>
+  </aside>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div><b>[ built around ]</b><p style="margin-top:6px;max-width:520px">AI systems for small businesses, built and maintained by a small business owner. Built Around is currently operated by Grant Alexander Studio.</p></div>
+  <p><a href="/guide/">Free AI guide</a> &nbsp;·&nbsp; <a href="/prompts/">Prompt Library</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy</a></p>
+</div></footer>
+<script>
+document.addEventListener('click',function(e){
+  var b=e.target.closest('.copy'); if(!b) return;
+  var t=b.parentNode.querySelector('.p-text'); if(!t) return;
+  var text=t.innerText.trim(), label=b.dataset.label||(b.dataset.label=b.textContent);
+  function done(){b.textContent='Copied';b.classList.add('done');setTimeout(function(){b.textContent=label;b.classList.remove('done')},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=text;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();a.setSelectionRange(0,text.length);try{document.execCommand('copy');done()}catch(_){b.textContent='Press and hold to copy'}document.body.removeChild(a)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done,fallback)}else{fallback()}
+});
+</script>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script><script>
+(function(){
+  // beehiiv hides its form for a visitor who already subscribed in this browser (cookie bhv_<publication>_subscribed).
+  var box=document.getElementById('signup-form');
+  function has(){return document.cookie.indexOf('_subscribed=')>-1&&document.cookie.indexOf('bhv_')>-1}
+  function formShown(){return !!box.querySelector('iframe,form,input')}
+  function check(final){
+    if(formShown())return true;
+    if(has()){document.getElementById('already').hidden=false;return true}
+    if(final){document.getElementById('noform').hidden=false}
+    return false;
+  }
+  var n=0,t=setInterval(function(){n++;if(check(n>=12))clearInterval(t)},500);
+})();
+</script>
+</body></html>
