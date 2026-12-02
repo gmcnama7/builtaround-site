@@ -7,15 +7,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Built Around">
 <meta property="og:url" content="https://builtaround.ai/">
-<meta property="og:title" content="Built Around: Your business. With a lot more help.">
-<meta property="og:description" content="We build AI systems that know your business, handle the work you don't have time for, and make possible what you couldn't take on before.">
+<meta property="og:title" content="Built Around: Your business and life. With a lot more help.">
+<meta property="og:description" content="We build AI systems that know your business or your household, handle the work you don't have time for, and make possible what you couldn't take on before. You don't have to be a business owner to have one.">
 <meta property="og:image" content="https://builtaround.ai/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Built Around: Your business. With a lot more help. Beside an illustrated list of three things that need the owner, each a decision or a draft.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Built Around: Your business. With a lot more help.">
-<meta name="twitter:description" content="We build AI systems that know your business, handle the work you don't have time for, and make possible what you couldn't take on before.">
+<meta name="twitter:title" content="Built Around: Your business and life. With a lot more help.">
+<meta name="twitter:description" content="We build AI systems that know your business or your household, handle the work you don't have time for, and make possible what you couldn't take on before. You don't have to be a business owner to have one.">
 <meta name="twitter:image" content="https://builtaround.ai/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -349,6 +349,13 @@ footer p{max-width:520px}
 .fix{border-top:1px solid var(--pine-line);padding-top:16px;display:flex;flex-direction:column;gap:10px}
 .fix .was{font-size:16px;color:var(--pine-mut)}
 .fix .now::before{content:"→ ";color:var(--amber)}
+.at-home .fix{border-top-color:var(--ink)}
+.at-home .fix .was{color:var(--muted)}
+.at-home .fixes{margin-bottom:36px}
+@media (min-width:1021px){.fixes.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:561px) and (max-width:1020px){.fixes.four{grid-template-columns:1fr 1fr}}
+.hero-home{font-size:16px;margin-top:-6px}
+.h1-s{display:inline-block}
 .fix .now{font-family:var(--display);font-stretch:112%;font-weight:700;font-size:clamp(19px,1.9vw,22px);line-height:1.2}
 .closer{font-size:clamp(19px,2.2vw,23px);max-width:720px}
 
@@ -1150,11 +1157,12 @@ footer p{max-width:520px}
   <section class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <p class="kicker">Built by a small business owner, for small businesses</p>
-        <h1>Your business. With a lot more help.</h1>
-        <p class="lede">We build AI systems that know your business, handle the work you don't have time for, and make possible what you couldn't take on before.</p>
+        <p class="kicker">Built by and for small business owners, creators, and busy parents</p>
+        <h1><span class="h1-s">Your business and life.</span> <span class="h1-s">With a lot more help.</span></h1>
+        <p class="lede">We build AI systems that know your business or your household, handle the work you don't have time for, and make possible what you couldn't take on before. You don't have to be a business owner to have one.</p>
         <div class="btns"><a class="btn" href="#start">Build my system</a><a class="btn ghost" href="#work">See it work</a></div>
         <p class="btn-note">A short form about your business. You hear back within one business day.</p>
+        <p class="hero-home"><a class="arrow-link" href="#home/parents">See what it does at home →</a></p>
       </div>
 
     </div>
@@ -1295,6 +1303,22 @@ footer p{max-width:520px}
         <div class="fix"><p class="was">Some work never gets done at all</p><p class="now">Now it gets done</p></div>
       </div>
       <p class="closer">We set it all up for you, built around how your business actually works.</p>
+    </div>
+  </section>
+
+  <section class="sec band at-home" id="at-home">
+    <div class="wrap">
+      <div class="head"><p class="label">At home</p><h2>We build AI systems for busy parents too.</h2><p class="lede">If the school emails, the practice schedule, and what's for dinner all live in your head, we can set up an AI system around your family. We connect it to your Gmail and Google Calendar, so when you ask it something, the answer comes from your own emails and schedule.</p></div>
+      <div class="fixes four">
+        <div class="fix"><p class="was">A long school email</p><p class="now">The dates pulled out for you</p></div>
+        <div class="fix"><p class="was">Practices, pickups, and appointments</p><p class="now">What's on this week, when you ask</p></div>
+        <div class="fix"><p class="was">Dinner, every night</p><p class="now">A week of dinners and a grocery list</p></div>
+        <div class="fix"><p class="was">A birthday party to plan</p><p class="now">The menu, the invitation, and the <span style="white-space:nowrap">to-do</span> list</p></div>
+      </div>
+      <p class="closer">We set it all up for you, built around how your family actually works, and you don't have to know anything about AI to use it.</p>
+      <div class="btns" style="margin-top:28px"><a class="btn" href="#start/home">Tell us about your household</a><a class="btn ghost" href="/guide/">Get the free AI guide</a></div>
+      <p class="how-note" style="margin-top:18px">It's a short form about your household, and you hear back within one business day.</p>
+      <p class="how-note" style="margin-top:10px">We set your AI system up in an account that's yours, so it sees only what you share.</p>
     </div>
   </section>
 
@@ -1824,7 +1848,7 @@ footer p{max-width:520px}
         <h1 style="font-size:clamp(36px,5vw,58px)">What would yours look like?</h1>
         <p class="lede" id="f-lede">Tell us a little about your business. You'll get back a short, specific picture of what it could hand off. Free, and before you decide anything.</p>
         <ul>
-          <li>No pitch call. The first reply is about your business, not a deck.</li>
+          <li id="f-li-reply">No pitch call. The first reply is about your business, not a deck.</li>
           <li>Built in your own accounts, so you own all of it.</li>
           <li>If it's not a fit, we'll say so.</li>
         </ul>
@@ -1834,10 +1858,10 @@ footer p{max-width:520px}
           <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
           <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
         </div>
-        <div class="field"><label for="f-biz">What does your business do?</label><small>One line is plenty. A website link works too.</small><input id="f-biz" name="business" type="text" required></div>
-        <div class="field"><label for="f-size">How many people, counting you?</label>
+        <div class="field"><label for="f-biz" id="f-biz-label">What does your business do?</label><small id="f-biz-hint">One line is plenty. A website link works too.</small><input id="f-biz" name="business" type="text" required></div>
+        <div class="field" id="f-size-field"><label for="f-size">How many people, counting you?</label>
           <select id="f-size" name="team_size" required><option value="" disabled selected>Choose one</option><option>Just me</option><option>2 to 5</option><option>6 to 15</option><option>16 to 30</option><option>More than 30</option></select></div>
-        <div class="field"><label for="f-back" id="f-back-label">What keeps coming back to you that you wish didn't?</label><small><span class="nw" style="white-space:nowrap">Follow-ups</span>, posting, proposals, scheduling, remembering everything. Whatever it is for you.</small><textarea id="f-back" name="comes_back"></textarea></div>
+        <div class="field"><label for="f-back" id="f-back-label">What keeps coming back to you that you wish didn't?</label><small id="f-back-hint"><span class="nw" style="white-space:nowrap">Follow-ups</span>, posting, proposals, scheduling, remembering everything. Whatever it is for you.</small><textarea id="f-back" name="comes_back"></textarea></div>
         <div class="field"><label for="f-when">When would you want this running? <span class="opt">(optional)</span></label>
           <select id="f-when" name="timing"><option value="" selected>Choose one</option><option>This month</option><option>In the next few months</option><option>Just curious</option></select></div>
         <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company_website_2" tabindex="-1" autocomplete="off"></label></div>
@@ -1855,7 +1879,7 @@ footer p{max-width:520px}
 
 <footer>
   <div class="wrap">
-    <div><b>[ built around ]</b><p style="margin-top:6px">AI systems for small businesses, built and maintained by a small business owner. Built Around is currently operated by Grant Alexander Studio.</p></div>
+    <div><b>[ built around ]</b><p style="margin-top:6px">AI systems for small businesses and busy parents, built and maintained by a small business owner. Built Around is currently operated by Grant Alexander Studio.</p></div>
     <p>Every example on this site is a made-up company with sample data, and labeled that way.</p>
     <p class="foot-links"><a href="/guide/">Free AI guide</a> &nbsp;·&nbsp; <a href="/prompts/">Prompt Library</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy</a></p>
   </div>
@@ -2401,17 +2425,24 @@ function route(){
   if(id === 'work' && parts[1] && B[parts[1]] && parts[1] !== lens) setLens(parts[1], true);
   pages.forEach(function(p){ p.hidden = p.dataset.page !== id; });
   navs.forEach(function(a){ if(a.dataset.nav === id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
-  if(id === 'start') startMode(parts[1] === 'website');
+  if(id === 'start') startMode(parts[1] === 'website', parts[1] === 'home');
   window.scrollTo(0,0);
+  if(id === 'home' && parts[1] === 'parents'){ var ah = document.getElementById('at-home'), hd = document.querySelector('.site-head'); if(ah) setTimeout(function(){ window.scrollTo(0, ah.getBoundingClientRect().top + window.pageYOffset - (hd ? hd.offsetHeight : 0)); }, 0); }
   if(id === 'websites' && parts[1] === 'examples'){ var ex = document.getElementById('ws-examples'); if(ex) setTimeout(function(){ ex.scrollIntoView(); }, 0); }
 }
 // Websites: arriving from the Websites page sets the start form up for a website inquiry.
-var siteMode = false, fLede = document.getElementById('f-lede'), fBackLabel = document.getElementById('f-back-label');
-var START_COPY = {lede:fLede.textContent, label:fBackLabel.textContent};
-function startMode(web){
-  siteMode = web;
-  fLede.textContent = web ? 'Tell us a little about your business and the website you want. You hear back within one business day, with a price in writing before anything starts.' : START_COPY.lede;
-  fBackLabel.textContent = web ? 'What do you want your website to do for you?' : START_COPY.label;
+var siteMode = false, homeMode = false, fLede = document.getElementById('f-lede'), fBackLabel = document.getElementById('f-back-label');
+var fReply = document.getElementById('f-li-reply'), fBizLabel = document.getElementById('f-biz-label'), fBizHint = document.getElementById('f-biz-hint'), fBackHint = document.getElementById('f-back-hint'), fSizeField = document.getElementById('f-size-field');
+var START_COPY = {lede:fLede.textContent, label:fBackLabel.textContent, reply:fReply.textContent, biz:fBizLabel.textContent, bizHint:fBizHint.textContent, backHint:fBackHint.innerHTML};
+function startMode(web, home){
+  siteMode = !!web; homeMode = !!home;
+  fLede.textContent = web ? 'Tell us a little about your business and the website you want. You hear back within one business day, with a price in writing before anything starts.' : home ? "Tell us a little about your household. You'll get back a short, specific picture of what an AI system could take off your plate. Free, and before you decide anything." : START_COPY.lede;
+  fBackLabel.textContent = web ? 'What do you want your website to do for you?' : home ? "What do you keep track of that you wish you didn't?" : START_COPY.label;
+  fReply.textContent = home ? 'The first reply is about your family, not a sales pitch.' : START_COPY.reply;
+  fBizLabel.textContent = home ? "Who's in your household?" : START_COPY.biz;
+  fBizHint.textContent = home ? 'How many adults and kids, so we know what to plan around. No names needed.' : START_COPY.bizHint;
+  if(home) fBackHint.textContent = 'School emails, schedules, meals, appointments, planning. Whatever it is for you.'; else fBackHint.innerHTML = START_COPY.backHint;
+  fSizeField.hidden = home;
   var ta = document.getElementById('f-back');
   if(web && !ta.value) ta.value = 'Website: ';
   if(!web && ta.value === 'Website: ') ta.value = '';
@@ -2462,7 +2493,7 @@ form.addEventListener('submit', function(e){
   e.preventDefault();
   okMsg.hidden = true; errMsg.hidden = true;
   if(form.elements.company_website_2.value){ okMsg.hidden = false; return; } // honeypot: pretend success
-  var required = ['f-name','f-email','f-biz','f-size'], bad = null;
+  var required = homeMode ? ['f-name','f-email','f-biz'] : ['f-name','f-email','f-biz','f-size'], bad = null;
   required.forEach(function(id){ var f = document.getElementById(id); f.style.borderColor = ''; if(!f.value.trim() && !bad) bad = f; });
   var em = document.getElementById('f-email');
   if(!bad && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value)) bad = em;
@@ -2471,7 +2502,8 @@ form.addEventListener('submit', function(e){
   sendBtn.disabled = true; sendBtn.textContent = 'Sending…';
   var data = {};
   ['name','email','business','team_size','comes_back','timing','heard_about'].forEach(function(k){ data[k] = form.elements[k].value; });
-  data.page = siteMode ? 'builtaround.ai/#websites' : 'builtaround.ai';
+  data.page = siteMode ? 'builtaround.ai/#websites' : homeMode ? 'builtaround.ai/#home/parents' : 'builtaround.ai';
+  if(homeMode){ data.team_size = 'Household'; data.business = '[Household] ' + data.business; }
   var ctl = new AbortController(); var tm = setTimeout(function(){ ctl.abort(); }, 12000);
   fetch(FORM_ENDPOINT, {method:'POST', body:new URLSearchParams(data), signal:ctl.signal})
     .then(function(r){ return r.json(); })
