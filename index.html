@@ -1121,6 +1121,94 @@ footer p{max-width:520px}
   .nav a{padding:6px 8px;font-size:14.5px}
 }
 
+/* ---------- For parents page and hero paths (Dec 2026) ---------- */
+.nav a.nav-parents{margin-left:8px;position:relative}
+.nav a.nav-parents::before{content:"";position:absolute;left:-5px;top:8px;bottom:8px;border-left:1px solid var(--line)}
+.paths{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;max-width:900px}
+.path{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:14px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);padding:20px 22px 22px}
+.path .btn-note{margin-top:0}
+.path .btns{justify-content:flex-start}
+.path .btn{padding:15px 22px;font-size:16.5px}
+@media (max-width:760px){.paths{grid-template-columns:1fr}}
+
+.p-hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);gap:52px;align-items:center;padding-block:64px 88px}
+.p-hero .hero-copy{gap:22px}
+.p-hero .hero-copy h1{font-size:clamp(34px,4vw,52px);line-height:1.06}
+.p-hero .hero-copy h1 .h1-s{display:block;white-space:normal}
+.p-hero .lede{max-width:560px}
+.p-hero .btn-note{margin-top:-6px}
+.p-win{transform:rotate(.6deg)}
+.p-chat{display:flex;flex-direction:column;gap:14px;padding:20px}
+.p-ask{align-self:flex-end;max-width:88%;background:var(--accent);color:var(--accent-ink);border-radius:18px 18px 4px 18px;padding:12px 16px;font-size:16.5px;line-height:1.4}
+.p-ans{background:var(--card);border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:16px 18px;display:flex;flex-direction:column;gap:0}
+.p-ans>.mono{margin-bottom:6px}
+.p-row{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 12px;padding:11px 0;border-top:1px solid var(--line)}
+.p-row .d{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--amber-ink);padding-top:3px}
+.p-row b{font-weight:700;font-size:16px;line-height:1.35}
+.p-row small{grid-column:2;color:var(--muted);font-size:13.5px;line-height:1.35}
+.p-skip{border-top:1px solid var(--line);padding-top:11px;color:var(--muted);font-size:14.5px}
+.p-tag{align-self:flex-start}
+
+.p-tabs{margin-bottom:22px}
+.p-panel{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:start}
+.p-panel .p-you{display:flex;flex-direction:column;gap:12px}
+.p-panel .p-you .p-ask{align-self:flex-start;border-radius:18px 18px 18px 4px;font-size:18px;max-width:none}
+.p-panel .p-you p.muted{font-size:15.5px}
+.p-out{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:16px;box-shadow:0 40px 80px -52px var(--shadow)}
+.p-out h3{font-size:19px}
+.p-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.p-cols.two{grid-template-columns:1fr 1fr}
+.p-cols>div{display:flex;flex-direction:column;gap:8px;border-top:2px solid var(--ink);padding-top:12px;min-width:0}
+.p-cols ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:15.5px;line-height:1.4}
+.p-cols li b{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--amber-ink);font-weight:500;margin-right:6px}
+.p-cols p{font-size:15.5px;line-height:1.45}
+.p-invite{font-family:var(--serif);font-size:17px!important;line-height:1.45!important}
+.p-out .p-foot{font-size:14.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+
+.applist.p-apps{grid-template-columns:repeat(3,minmax(0,1fr))}
+.p-says{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
+.p-say{border:1px solid var(--pine-line);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:8px}
+.p-say .mono{color:var(--amber)}
+.p-say q{font-size:17px;line-height:1.4;quotes:"\201C" "\201D"}
+.p-mine{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.p-mine li{display:flex;flex-direction:column;gap:8px;padding-top:16px;border-top:2px solid var(--ink)}
+.p-mine p{color:var(--muted);font-size:16.5px}
+.p-why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.p-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 24px 26px;display:flex;flex-direction:column;gap:14px}
+.p-card q{font-family:var(--serif);font-size:24px;line-height:1.22;color:var(--ink);quotes:none}
+.p-card p{color:var(--muted);font-size:16.5px;line-height:1.5;border-top:2px solid var(--amber);padding-top:14px}
+.p-imagine{padding-block:84px}
+.p-imagine .head{max-width:900px}
+.p-imagine h2{font-size:clamp(30px,4.2vw,50px)}
+.applist.p-apps{row-gap:26px}
+.p-price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.p-incl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.p-incl li{padding:16px 0;border-top:1px solid var(--line);color:var(--muted);font-size:16.5px;line-height:1.45}
+.p-incl li:first-child{border-top:2px solid var(--ink)}
+.p-incl li b{display:block;color:var(--ink);font-size:18px;margin-bottom:3px}
+@media (max-width:1020px){.p-why{grid-template-columns:1fr 1fr}.p-price .wrap{grid-template-columns:1fr;gap:32px}}
+@media (max-width:760px){.p-why{grid-template-columns:1fr}.p-card q{font-size:22px}}
+.at-home.slim .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.at-home.slim{padding-block:64px}
+.at-home.slim .head{margin-bottom:0;max-width:700px}
+.at-home.slim h2{font-size:clamp(26px,3.4vw,38px)}
+@media (max-width:1020px){
+  .p-hero .wrap{grid-template-columns:1fr;gap:36px;padding-block:44px 72px}
+  .p-win{transform:none;max-width:560px}
+  .p-panel{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .p-cols,.p-cols.two,.p-says,.p-mine,.applist.p-apps{grid-template-columns:1fr}
+  .p-out{padding:18px}
+}
+@media (max-width:860px){
+  .nav a[data-nav="home"]{order:-2}
+  .nav a.nav-parents{order:-1;margin-left:0}
+  .nav a.nav-parents::before{display:none}
+  .p-tabs{border-radius:22px}
+  .p-tabs button{padding:9px 12px;font-size:14.5px}
+}
+
 /* free guide button (Dec 2026) */
 .cta-guide{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--amber)}
 .cta-guide:hover{background:var(--amber-soft);filter:none}
@@ -1147,6 +1235,7 @@ footer p{max-width:520px}
       <a href="#engines" data-nav="engines">Engines</a>
       <a href="#setup" data-nav="setup">Setup</a>
       <a href="#websites" data-nav="websites">Websites</a>
+      <a href="#parents" data-nav="parents" class="nav-parents">For parents</a>
     </nav>
     <a href="/guide/" class="cta-mini cta-guide">Get the free AI guide</a>
     <a href="#start" data-nav="start" class="cta-mini">Start yours</a>
@@ -1163,9 +1252,10 @@ footer p{max-width:520px}
         <p class="kicker">Built by and for small business owners, creators, and busy parents</p>
         <h1><span class="h1-s">Your business and life.</span> <span class="h1-s">With a lot more help.</span></h1>
         <p class="lede">We build AI systems that know your business or your household, handle the work you don't have time for, and make possible what you couldn't take on before. You don't have to be a business owner to have one.</p>
-        <div class="btns"><a class="btn" href="#start">Build my system</a><a class="btn ghost" href="#work">See it work</a></div>
-        <p class="btn-note">A short form about your business. You hear back within one business day.</p>
-        <p class="hero-home"><a class="arrow-link" href="#home/parents">See what it does at home →</a></p>
+        <div class="paths">
+          <div class="path"><p class="label">For your business</p><div class="btns"><a class="btn" href="#start">Build my system</a><a class="btn ghost" href="#work">See it work</a></div><p class="btn-note">A short form about your business. You hear back within one business day.</p></div>
+          <div class="path"><p class="label">For parents</p><div class="btns"><a class="btn" href="#parents">See what it does at home</a></div><p class="btn-note">School emails, schedules, and dinner, with a lot more help.</p></div>
+        </div>
       </div>
 
     </div>
@@ -1309,22 +1399,6 @@ footer p{max-width:520px}
     </div>
   </section>
 
-  <section class="sec band at-home" id="at-home">
-    <div class="wrap">
-      <div class="head"><p class="label">At home</p><h2>We build AI systems for busy parents too.</h2><p class="lede">If the school emails, the practice schedule, and what's for dinner all live in your head, we can set up an AI system around your family. We connect it to your Gmail and Google Calendar, so when you ask it something, the answer comes from your own emails and schedule.</p></div>
-      <div class="fixes four">
-        <div class="fix"><p class="was">A long school email</p><p class="now">The dates pulled out for you</p></div>
-        <div class="fix"><p class="was">Practices, pickups, and appointments</p><p class="now">What's on this week, when you ask</p></div>
-        <div class="fix"><p class="was">Dinner, every night</p><p class="now">A week of dinners and a grocery list</p></div>
-        <div class="fix"><p class="was">A birthday party to plan</p><p class="now">The menu, the invitation, and the <span style="white-space:nowrap">to-do</span> list</p></div>
-      </div>
-      <p class="closer">We set it all up for you, built around how your family actually works, and you don't have to know anything about AI to use it.</p>
-      <div class="btns" style="margin-top:28px"><a class="btn" href="#start/home">Tell us about your household</a><a class="btn ghost" href="/guide/">Get the free AI guide</a></div>
-      <p class="how-note" style="margin-top:18px">It's a short form about your household, and you hear back within one business day.</p>
-      <p class="how-note" style="margin-top:10px">We set your AI system up in an account that's yours, so it sees only what you share.</p>
-    </div>
-  </section>
-
   <section class="sec">
     <div class="wrap">
       <div class="head"><p class="label">You might already use ChatGPT or Claude</p><h2>Having the tool isn't the same as having it set up for your business.</h2></div>
@@ -1397,10 +1471,178 @@ footer p{max-width:520px}
     </div>
   </section>
 
+  <section class="sec band at-home slim" id="at-home">
+    <div class="wrap">
+      <div class="head"><p class="label">At home</p><h2>We build AI systems for busy parents too.</h2><p class="lede">If you're the one keeping track of the school emails, the practices, and the forms, we set up an AI system you can ask, and it answers from your own inbox and calendar.</p></div>
+      <a class="btn" href="#parents">See what it does at home</a>
+    </div>
+  </section>
+
   <section class="cta-band">
     <div class="wrap">
       <div><h2>Curious what it would take off your plate?</h2><p class="fine">Tell us about your business. No pitch deck, no pressure.</p></div>
       <a class="btn on-dark" href="#start">Build my system</a>
+    </div>
+  </section>
+</div>
+
+<!-- ================= FOR PARENTS ================= -->
+<div class="view" data-page="parents" hidden>
+  <section class="hero p-hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="label">For parents</p>
+        <h1><span class="h1-s">You keep track of everything for your family.</span> <span class="h1-s">Now you have help.</span></h1>
+        <p class="lede">We set up an AI system connected to your own email and calendar, so the school emails, the practice schedule, the forms, and what's for dinner don't have to live only in your head. You ask it, and it answers from what's in your inbox and on your calendar.</p>
+        <div class="btns"><a class="btn" href="#start/home">Tell us about your household</a><a class="btn ghost" href="#parents/examples">See what it does</a></div>
+        <p class="btn-note">$395 to set up. It runs in an AI app, in your own account, and the app has its own monthly plan that you pay to the app. A short form about your household is the first step, and you hear back within one business day with what it could handle for you.</p>
+      </div>
+      <div class="win p-win" aria-label="Example of asking about the week">
+        <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="win-title">Your AI system</span><span class="win-sub">Sunday night</span></div>
+        <div class="p-chat">
+          <p class="p-ask">What do I need to know for this week?</p>
+          <div class="p-ans">
+            <span class="mono">From your email and calendar</span>
+            <div class="p-row"><span class="d">Mon</span><b>The picture day order form is due. Picture day is Tuesday.</b><small>School email, Friday</small></div>
+            <div class="p-row"><span class="d">Wed</span><b>Soccer moved to 5:30 at Field 2.</b><small>Coach's email, Saturday</small></div>
+            <div class="p-row"><span class="d">Thu</span><b>Early release. Pickup is at 1:45.</b><small>Your calendar</small></div>
+            <div class="p-row"><span class="d">Fri</span><b>Museum trip permission slip is due.</b><small>School email, Tuesday</small></div>
+            <div class="p-row"><span class="d">Sat</span><b>Dentist for both kids at 9:00.</b><small>Your calendar</small></div>
+          </div>
+          <span class="example-tag p-tag">Example. A made-up family.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band">
+    <div class="wrap">
+      <div class="head"><p class="label">At your house</p><h2>If any of these sound like your week, this is for you.</h2></div>
+      <div class="p-why">
+        <div class="p-card"><q>I'm the only one who knows what's happening this week.</q><p>Ask on Sunday night and the week is laid out from your email and calendar, with what's due, what moved, and who needs to be where.</p></div>
+        <div class="p-card"><q>I found out about picture day the night before.</q><p>Schools send a lot of email, and the one line that needs you can be six paragraphs down. Ask what school sent that needs you, and you get the dates and the to-dos.</p></div>
+        <div class="p-card"><q>It's 5 o'clock and I don't know what's for dinner.</q><p>Ask for a week of dinners and you get one built around what your kids will eat and what's on your calendar, with the grocery list written for you.</p></div>
+        <div class="p-card"><q>Two practices and a pickup, all at 5:30.</q><p>Ask what overlaps this week, and it reads your calendar and tells you, while there's still time to trade a carpool.</p></div>
+        <div class="p-card"><q>The birthday is in three weeks and I haven't started.</q><p>For the party or the family trip, you ask and get a plan and a to-do list, so starting isn't the hard part anymore.</p></div>
+        <div class="p-card"><q>Where did the money go this month?</q><p>With your bank and cards linked, read only, it can show you what you spent and where.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band-dark p-imagine">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:0"><h2>Imagine not having to keep all of it in your head.</h2><p class="lede" style="color:var(--pine-mut)">You still make every decision. You just ask what's due, who needs to be where, and what's for dinner, instead of piecing it together from every school email and the calendar. And your system will help you keep track of it all and take care of what it can for you.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="p-examples">
+    <div class="wrap">
+      <div class="head"><p class="label">See it work</p><h2>Three things you could ask it.</h2><p class="lede">You type what you need, the way you'd ask a person.</p></div>
+      <div class="seg p-tabs" role="tablist" aria-label="Pick an example" id="p-tabs">
+        <button role="tab" aria-selected="true" aria-controls="p-ex-school" data-pex="school">A school email</button>
+        <button role="tab" aria-selected="false" aria-controls="p-ex-dinner" data-pex="dinner">Dinner this week</button>
+        <button role="tab" aria-selected="false" aria-controls="p-ex-party" data-pex="party">A birthday party</button>
+      </div>
+
+      <div class="p-panel" role="tabpanel" id="p-ex-school" data-pex="school">
+        <div class="p-you"><span class="mono">You ask</span><p class="p-ask">What do I need to do about the spring concert email?</p><p class="muted">It reads the school's email in your inbox and tells you what the email needs from you.</p><span class="example-tag p-tag">Example. A made-up family.</span></div>
+        <div class="p-out">
+          <h3>What the email needs from you</h3>
+          <div class="p-ans" style="border:0;padding:0;border-radius:0">
+            <div class="p-row"><span class="d">Fri</span><b>Sign up to bring a snack.</b><small>The sign-up link is in the email, and it closes this Friday.</small></div>
+            <div class="p-row"><span class="d">Wear</span><b>Black pants and a white shirt.</b><small>No sneakers, the email says.</small></div>
+            <div class="p-row"><span class="d">Thu</span><b>The concert is next Thursday at 6:30 in the gym.</b><small>Kids arrive by 6:00.</small></div>
+          </div>
+          <p class="p-foot">The other nine paragraphs didn't need anything from you.</p>
+        </div>
+      </div>
+
+      <div class="p-panel" role="tabpanel" id="p-ex-dinner" data-pex="dinner" hidden>
+        <div class="p-you"><span class="mono">You ask</span><p class="p-ask">Plan dinners for this week around our schedule. Two kids, and one won't eat anything green.</p><p class="muted">It checks your calendar first, so the busy night gets the easy dinner.</p><span class="example-tag p-tag">Example. A made-up family.</span></div>
+        <div class="p-out">
+          <h3>Five dinners, planned around your week</h3>
+          <div class="p-cols two">
+            <div><span class="mono">This week</span><ul>
+              <li><b>Mon</b>Sheet-pan chicken, potatoes, and carrots</li>
+              <li><b>Tue</b>Tacos, toppings on the side</li>
+              <li><b>Wed</b>Slow-cooker chili, ready when soccer ends</li>
+              <li><b>Thu</b>Breakfast for dinner</li>
+              <li><b>Fri</b>Homemade pizza, half plain cheese</li></ul></div>
+            <div><span class="mono">Grocery list</span><ul>
+              <li><b>Produce</b>Potatoes, carrots, tomatoes, berries</li>
+              <li><b>Fridge</b>Chicken thighs, ground beef, eggs, butter, shredded cheese, mozzarella, pepperoni</li>
+              <li><b>Pantry</b>Tortillas, salsa, beans, crushed tomatoes, chili seasoning, pancake mix, syrup, pizza dough, pizza sauce</li></ul></div>
+          </div>
+          <p class="p-foot">It saw soccer on your calendar and put the slow cooker on Wednesday. If you use Instacart, it can put the list in your cart for you to check out.</p>
+        </div>
+      </div>
+
+      <div class="p-panel" role="tabpanel" id="p-ex-party" data-pex="party" hidden>
+        <div class="p-you"><span class="mono">You ask</span><p class="p-ask">Plan Maya's 8th birthday at our house for 12 kids. Find a Saturday that works.</p><p class="muted">You get the date, the food, the words for the invitation, and what to do on which day.</p><span class="example-tag p-tag">Example. A made-up family.</span></div>
+        <div class="p-out">
+          <h3>Maya's party, planned</h3>
+          <p class="p-foot" style="border-top:0;padding-top:0">Saturday the 14th is open on your calendar. The 21st has the recital.</p>
+          <div class="p-cols">
+            <div><span class="mono">The menu</span><ul><li>Pizza, 4 large</li><li>Fruit skewers</li><li>Juice boxes and water</li><li>Cupcakes, 18</li></ul></div>
+            <div><span class="mono">The invitation</span><p class="p-invite">Maya is turning 8! Join us Saturday the 14th, from 2 to 4 at our house, for pizza and cupcakes. Please RSVP by the 7th.</p></div>
+            <div><span class="mono">The to-do list</span><ul>
+              <li><b>2 weeks out</b>Send the invitation</li>
+              <li><b>1 week out</b>Count RSVPs, order cupcakes</li>
+              <li><b>Friday</b>Pick up cupcakes, set the table</li>
+              <li><b>Saturday</b>Order pizza for 1:45</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band-dark">
+    <div class="wrap">
+      <div class="head"><p class="label">The apps it can connect to</p><h2>It can connect to many of the apps your family already uses.</h2></div>
+      <div class="applist p-apps" style="margin-top:0">
+        <div><span class="mono">Email and calendar</span><p><span>Gmail</span><span>Google Calendar</span><span>Outlook</span><span>iPhone Calendar</span></p></div>
+        <div><span class="mono">Lists and notes</span><p><span>Todoist</span><span>Reminders on iPhone</span><span>Notion</span><span>Google Drive</span><span>Google Docs</span><span>Google Sheets</span></p></div>
+        <div><span class="mono">Food</span><p><span>Instacart</span><span>Uber Eats</span><span>Resy</span></p></div>
+        <div><span class="mono">Money</span><p><span>Bank and card accounts (read only)</span><span>Credit Karma</span><span>TurboTax</span></p></div>
+        <div><span class="mono">Trips and weekends</span><p><span>Booking.com</span><span>Tripadvisor</span><span>Viator</span><span>AllTrails</span><span>StubHub</span></p></div>
+        <div><span class="mono">And more</span><p><span>Taskrabbit</span><span>Thumbtack</span><span>Canva</span><span>Spotify</span><span>Audible</span></p></div>
+      </div>
+      <p class="plug-fine">You won't use all of these, and you connect only the ones you want. If yours isn't here, tell us in the form, and we'll go through what you use when we talk.</p>
+    </div>
+  </section>
+
+  <section class="sec p-price">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:0"><p class="label">What it costs</p><h2>$395, and we set it up with you.</h2><p class="lede">You don't have to know anything about AI.</p><div class="btns" style="margin-top:22px"><a class="btn" href="#start/home">Tell us about your household</a></div></div>
+      <ul class="p-incl">
+        <li><b>One 90-minute call</b>We help you connect your email, your calendar, and the apps you choose, around how your household runs.</li>
+        <li><b>A quick check-in call two weeks later</b>Once you've used it for real.</li>
+        <li><b>For one household</b>Set up in your own account and connected to one person's email and calendar.</li>
+        <li><b>Paid before your call</b>We guarantee a working system. Once it's delivered and working there are no refunds, and you get a couple of weeks of adjustments after that.</li>
+        <li><b>One other cost</b>The AI app it runs in has its own monthly plan, which you pay to the app directly.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec band">
+    <div class="wrap">
+      <div class="head"><p class="label">Questions</p><h2>The short answers</h2></div>
+      <div class="faq">
+        <details><summary>Do I need to know anything about AI?</summary><p>No. On the call, we show you how to ask it for things in plain words.</p></details>
+        <details><summary>What will I actually use?</summary><p>An AI app on your phone and your computer. We help you open your own account, and there's no separate Built Around app.</p></details>
+        <details><summary>Can it see all of my email?</summary><p>Yes. It can read the inbox you connect, so you connect only what you choose.</p></details>
+        <details><summary>Can you see my email or my bank accounts?</summary><p>No. You connect them yourself, in your own AI account. We're with you while it's set up, so we see what comes up on your screen during that call. We don't see your bank information.</p></details>
+        <details><summary>Does it send emails for me?</summary><p>No. We set it up so it writes the note to the teacher or the coach, and you read it and send it.</p></details>
+        <details><summary>What if I don't use Gmail?</summary><p>It depends on what you use. Tell us in the form, and we'll tell you whether it can connect.</p></details>
+        <details><summary>Does it work with Alexa?</summary><p>Partly. Alexa can read and add to the same calendar your system uses. Alexa's own shopping and to-do lists are closed to outside apps.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div><h2>Curious what it would take off your plate?</h2><p class="fine">The first step is a short form about your household.</p></div>
+      <a class="btn on-dark" href="#start/home">Tell us about your household</a>
     </div>
   </section>
 </div>
@@ -1852,7 +2094,7 @@ footer p{max-width:520px}
         <p class="lede" id="f-lede">Tell us a little about your business. You'll get back a short, specific picture of what it could hand off. Free, and before you decide anything.</p>
         <ul>
           <li id="f-li-reply">No pitch call. The first reply is about your business, not a deck.</li>
-          <li>Built in your own accounts, so you own all of it.</li>
+          <li id="f-li-own">Built in your own accounts, so you own all of it.</li>
           <li>If it's not a fit, we'll say so.</li>
         </ul>
       </div>
@@ -2424,13 +2666,15 @@ var pages = Array.prototype.slice.call(document.querySelectorAll('.view'));
 var navs = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
 function route(){
   var raw = (location.hash || '#home').slice(1), parts = raw.split('/'), id = parts[0];
+  if(id === 'home' && parts[1] === 'parents'){ if(history.replaceState) history.replaceState(null, '', '#parents'); id = 'parents'; parts = ['parents']; }
   if(!pages.some(function(p){ return p.dataset.page === id; })) id = 'home';
   if(id === 'work' && parts[1] && B[parts[1]] && parts[1] !== lens) setLens(parts[1], true);
   pages.forEach(function(p){ p.hidden = p.dataset.page !== id; });
   navs.forEach(function(a){ if(a.dataset.nav === id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
   if(id === 'start') startMode(parts[1] === 'website', parts[1] === 'home');
   window.scrollTo(0,0);
-  if(id === 'home' && parts[1] === 'parents'){ var ah = document.getElementById('at-home'), hd = document.querySelector('.site-head'); if(ah) setTimeout(function(){ window.scrollTo(0, ah.getBoundingClientRect().top + window.pageYOffset - (hd ? hd.offsetHeight : 0)); }, 0); }
+  var startCta = document.querySelector('.cta-mini[data-nav="start"]'); if(startCta) startCta.setAttribute('href', (id === 'parents' || (id === 'start' && parts[1] === 'home')) ? '#start/home' : '#start');
+  if(id === 'parents' && parts[1] === 'examples'){ var pe = document.getElementById('p-examples'), hd = document.querySelector('.site-head'); if(pe) setTimeout(function(){ window.scrollTo(0, pe.getBoundingClientRect().top + window.pageYOffset - (hd ? hd.offsetHeight : 0)); }, 0); }
   if(id === 'websites' && parts[1] === 'examples'){ var ex = document.getElementById('ws-examples'); if(ex) setTimeout(function(){ ex.scrollIntoView(); }, 0); }
 }
 // Websites: arriving from the Websites page sets the start form up for a website inquiry.
@@ -2444,8 +2688,9 @@ function startMode(web, home){
   fReply.textContent = home ? 'The first reply is about your family, not a sales pitch.' : START_COPY.reply;
   fBizLabel.textContent = home ? "Who's in your household?" : START_COPY.biz;
   fBizHint.textContent = home ? 'How many adults and kids, so we know what to plan around. No names needed.' : START_COPY.bizHint;
-  if(home) fBackHint.textContent = 'School emails, schedules, meals, appointments, planning. Whatever it is for you.'; else fBackHint.innerHTML = START_COPY.backHint;
+  if(home) fBackHint.textContent = 'School emails, schedules, meals, appointments, planning. Tell us which email and apps you use, too.'; else fBackHint.innerHTML = START_COPY.backHint;
   fSizeField.hidden = home;
+  var fOwn = document.getElementById('f-li-own'); if(fOwn) fOwn.textContent = home ? "Set up in an account that's yours." : 'Built in your own accounts, so you own all of it.';
   var ta = document.getElementById('f-back');
   if(web && !ta.value) ta.value = 'Website: ';
   if(!web && ta.value === 'Website: ') ta.value = '';
@@ -2460,6 +2705,12 @@ document.querySelectorAll('a[href="#home"]').forEach(function(a){
     route();
   });
 });
+// For parents: example tabs
+var pTabs = Array.prototype.slice.call(document.querySelectorAll('#p-tabs [role="tab"]'));
+pTabs.forEach(function(t){ t.addEventListener('click', function(){
+  pTabs.forEach(function(o){ o.setAttribute('aria-selected', o === t ? 'true' : 'false'); });
+  document.querySelectorAll('.p-panel').forEach(function(p){ p.hidden = p.dataset.pex !== t.dataset.pex; });
+}); });
 setLens((location.hash.split('/')[1]) || 'trades', true);
 window.addEventListener('hashchange', route);
 window.addEventListener('popstate', route);
@@ -2505,7 +2756,7 @@ form.addEventListener('submit', function(e){
   sendBtn.disabled = true; sendBtn.textContent = 'Sending…';
   var data = {};
   ['name','email','business','team_size','comes_back','timing','heard_about'].forEach(function(k){ data[k] = form.elements[k].value; });
-  data.page = siteMode ? 'builtaround.ai/#websites' : homeMode ? 'builtaround.ai/#home/parents' : 'builtaround.ai';
+  data.page = siteMode ? 'builtaround.ai/#websites' : homeMode ? 'builtaround.ai/#parents' : 'builtaround.ai';
   if(homeMode){ data.team_size = 'Household'; data.business = '[Household] ' + data.business; }
   var ctl = new AbortController(); var tm = setTimeout(function(){ ctl.abort(); }, 12000);
   fetch(FORM_ENDPOINT, {method:'POST', body:new URLSearchParams(data), signal:ctl.signal})
