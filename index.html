@@ -1232,7 +1232,7 @@ footer p{max-width:520px}
 <style id="v2">
 /* ===== Value and design pass, 12/8/2026. Same paper, pine and amber; new compositions. ===== */
 .serif-say{font-family:var(--serif);font-weight:500;font-size:clamp(21px,2.3vw,27px);line-height:1.25;letter-spacing:-.005em;text-wrap:balance}
-.cap{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--muted);line-height:1.5}
+.v2-note{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--muted);line-height:1.5}
 .ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:18px;background:var(--sand)}
 
 /* hero */
@@ -1281,8 +1281,31 @@ footer p{max-width:520px}
 .v2-cap-copy h2{font-size:clamp(27px,3.2vw,40px)}
 .v2-cap-copy p{max-width:560px}
 
+/* hero photo crop: show the cabinets and ladder */
+.v2-hero-fig .ph{object-position:28% 72%}
+@media (min-width:981px){.v2-today{left:auto;right:12px;bottom:56px}}@media (min-width:1240px){.v2-today{right:-30px}}@media (min-width:981px){.v2-hero-fig figcaption{left:0;right:auto;text-align:left}}
+/* capacity sequence */
+.v2-seq{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s;width:100%}
+.v2-seq li{counter-increment:s;border-top:2px solid var(--ink);padding:12px 14px 0 0;display:flex;flex-direction:column;gap:4px}
+.v2-seq li::before{content:counter(s);font-family:var(--display);font-weight:800;font-size:20px;color:var(--amber-ink)}
+.v2-seq b{font-family:var(--display);font-stretch:112%;font-size:16.5px}
+.v2-seq span{font-size:14.5px;line-height:1.4;color:var(--muted)}
+.v2-yours{background:var(--amber-soft);border-radius:10px;padding:10px 14px;font-size:15.5px}
+@media (max-width:560px){.v2-seq{grid-template-columns:1fr 1fr;row-gap:18px}}
+/* websites: what a better site does */
+.ws-do{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start}
+.ws-do .head{margin-bottom:0}
+.ws-do h2{font-size:clamp(28px,3.3vw,42px)}
+.ws-ledger{margin:0;border-bottom:1px solid var(--line)}
+.ws-ledger .row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
+.ws-ledger dt{font-family:var(--serif);font-weight:500;font-size:clamp(18px,1.7vw,21px);line-height:1.25}
+.ws-ledger dd{margin:0;font-size:15.5px;color:var(--muted);line-height:1.45}
+.ws-ledger dd b{display:block;color:var(--ink);font-family:var(--display);font-stretch:112%;font-size:15.5px;margin-bottom:2px}
+@media (max-width:900px){.ws-do{grid-template-columns:1fr;gap:28px}}
+@media (max-width:560px){.ws-ledger .row{grid-template-columns:1fr;gap:4px}}
+.v2-price-note{margin-top:14px;font-size:14.5px;color:var(--muted);max-width:460px}
 /* compare lead-in */
-.v2-say{font-family:var(--serif);font-weight:500;font-size:clamp(20px,2.2vw,25px);line-height:1.3;color:var(--muted)}
+.v2-say{font-family:var(--serif);font-weight:500;font-size:clamp(21px,2.3vw,27px);line-height:1.3;color:var(--ink);max-width:760px;border-left:3px solid var(--amber);padding-left:16px}
 
 /* what it is: ownership strip on pine */
 .v2-own{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
@@ -1299,7 +1322,7 @@ footer p{max-width:520px}
 .v2-route .tag{font-family:var(--mono);font-stretch:100%;font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-soft);color:var(--amber-ink);border-radius:4px;padding:3px 7px}
 .v2-route .what{font-size:16px;color:var(--muted);max-width:520px}
 .v2-route .arrow-link{white-space:nowrap;justify-self:end}
-.v2-routes-foot{margin-top:22px;font-size:15.5px;color:var(--muted);max-width:760px}
+.v2-routes-foot{margin-top:26px;font-size:15.5px;color:var(--muted);max-width:820px;display:flex;flex-direction:column;gap:12px}.v2-routes-foot b{color:var(--ink)}.v2-routes-foot .arrow-link{margin-left:4px}
 
 /* steps */
 .v2-steps-foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
@@ -1312,7 +1335,7 @@ footer p{max-width:520px}
 .v2-says li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;box-shadow:0 22px 40px -34px var(--shadow)}
 .v2-says li:nth-child(2){margin-left:34px}
 .v2-says li:nth-child(3){margin-left:68px}
-.v2-says .cap{display:block;margin-bottom:10px}
+.v2-says .v2-note{display:block;margin-bottom:10px}
 
 /* other pages */
 .v2-setup-lede{margin-top:-18px;margin-bottom:40px}
@@ -1377,18 +1400,18 @@ footer p{max-width:520px}
           </div>
         </div>
         <figure class="v2-hero-fig">
-          <img class="ph" src="img/tollmark-kitchen.jpg" width="1000" height="750" alt="" fetchpriority="high">
-          <div class="v2-today" role="img" aria-label="Illustration: the owner's list for one Tuesday. One item needs her decision. Three more are already drafted or checked.">
-            <div class="v2-today-top" aria-hidden="true"><span class="mono">Dana's list · Tuesday</span><span class="example-tag">Illustration</span></div>
+          <img loading="lazy" decoding="async" class="ph" src="img/tollmark-reno.jpg" width="1100" height="800" alt="" fetchpriority="high">
+          <div class="v2-today" role="img" aria-label="Illustration: the owner of Tollmark Kitchen and Bath, a made-up remodeler, sees her list for one Tuesday. One item needs her decision. Three more are drafted and waiting for her OK.">
+            <div class="v2-today-top" aria-hidden="true"><span class="mono">Tollmark Kitchen &amp; Bath · Owner's list</span><span class="example-tag">Illustration</span></div>
             <ul aria-hidden="true">
               <li class="you"><i></i><b>Approve the plan for the March gap</b><span>Needs you</span></li>
               <li><i></i>Replies to 2 new inquiries<span>Drafted</span></li>
               <li><i></i>Follow-ups on 2 quiet estimates<span>Drafted</span></li>
               <li><i></i>Friday update for the Delgado job<span>Drafted</span></li>
             </ul>
-            <p class="v2-today-foot" aria-hidden="true">One thing needs Dana. Nothing sent without her.</p>
+            <p class="v2-today-foot" aria-hidden="true">Dana owns the business. The rest is drafted and waiting for her OK.</p>
           </div>
-          <figcaption class="cap">Tollmark Kitchen &amp; Bath is a made-up remodeler. Stock photo.</figcaption>
+          <figcaption class="v2-note">Tollmark Kitchen &amp; Bath is a made-up remodeler. Stock photo of a kitchen mid-remodel.</figcaption>
         </figure>
       </div>
     </div>
@@ -1399,8 +1422,8 @@ footer p{max-width:520px}
       <div class="head">
         <p class="label">What changes</p>
         <h2 id="change-h">A lot of your business waits on you. It doesn't have to.</h2>
-        <p class="lede">We set up an AI system that knows how your business works. It prepares the work that keeps your business moving, like replies, follow-ups and posts, and brings you the decisions.</p>
-        <p class="back">That could give you back attention for the work only you can do, and an evening that isn't spent catching up.</p>
+        <p class="lede">We set up an AI system that knows how your business works. It prepares the work that keeps your business moving, like replies, follow-ups, updates and posts, and brings you the decisions.</p>
+        <p class="back">When that work is already drafted, catching up means reading and approving instead of writing from scratch. That can give you your evenings back, and more attention for the work only you can do.</p>
       </div>
       <div class="v2-ledger">
         <div>
@@ -1415,7 +1438,7 @@ footer p{max-width:520px}
           <h3>Finally possible</h3>
           <dl>
             <div class="row"><dt>Marketing never makes the list</dt><span class="ar" aria-hidden="true">→</span><dd>Posts drafted from work you already did</dd></div>
-            <div class="row"><dt>Some work never gets done at all</dt><span class="ar" aria-hidden="true">→</span><dd>Now it gets done</dd></div>
+            <div class="row"><dt>Review requests never get sent</dt><span class="ar" aria-hidden="true">→</span><dd>A review request drafted when a job wraps up</dd></div>
           </dl>
         </div>
       </div>
@@ -1540,13 +1563,19 @@ footer p{max-width:520px}
       <figure class="v2-cap-fig">
         <img class="ph a" src="img/cardinal-fabric.jpg" width="760" height="760" alt="" loading="lazy">
         <img class="ph b" src="img/cardinal-watch.jpg" width="1100" height="800" alt="" loading="lazy">
-        <figcaption class="cap">Cardinal &amp; Co. is a made-up men's shop. Stock photos.</figcaption>
+        <figcaption class="v2-note">Cardinal &amp; Co. is a made-up men's shop. Stock photos.</figcaption>
       </figure>
       <div class="v2-cap-copy">
         <p class="label">More than an assistant</p>
         <h2 id="cap-h">Imagine having a marketing operation, even though you've never had a marketing person.</h2>
-        <p>Not just something that writes an Instagram caption. A system built around your business that can research what your customers care about, plan your content, write articles and emails, prepare social posts, review what's working, and use what it learns to improve the next round.</p>
-        <p>It doesn't have to be marketing. It could be sales or customer relationships, and we call each of these an Engine. You add them one at a time, and everything starts as a draft you approve.</p>
+        <ol class="v2-seq" aria-label="What a Marketing Engine does each month">
+          <li><b>Researches</b><span>what your customers keep asking about</span></li>
+          <li><b>Plans</b><span>the month: what to say, and when</span></li>
+          <li><b>Drafts</b><span>the newsletter, articles, posts and emails</span></li>
+          <li><b>Learns</b><span>from what got replies, for next month's plan</span></li>
+        </ol>
+        <p class="v2-yours"><b>Your part:</b> approve the plan, pick the photos, and send or publish what goes out.</p>
+        <p>Marketing is one example and sales is another, and we call each one an Engine. You add them one at a time.</p>
         <a class="arrow-link" href="#engines">See an Engine built for one shop →</a>
       </div>
     </div>
@@ -1554,14 +1583,14 @@ footer p{max-width:520px}
 
   <section class="sec">
     <div class="wrap">
-      <div class="head"><p class="v2-say">Everyone says use AI. Nobody shows you how.</p><h2>Having the tool isn't the same as having it set up for your business.</h2></div>
+      <div class="head"><p class="v2-say">We work out where AI is worth using in your business, then build it around how you work.</p><h2>Having the tool isn't the same as having it set up for your business.</h2></div>
       <div class="compare">
         <div class="side-card alone"><h3>AI on its own</h3>
           <ol><li>You notice the task</li><li>You explain your business</li><li>It drafts</li><li>You remember what's next</li></ol></div>
         <div class="side-card built"><h3>Built around your business</h3>
           <ol><li>It already knows your business</li><li>It spots the recurring work</li><li>It prepares the drafts</li><li class="decide">You decide</li></ol></div>
       </div>
-      <p class="how-note" style="margin-top:28px">Could you build pieces of this yourself? Sure. What you're paying for is the whole system built around your business, tested on your real past work, with ongoing updates as the tools change on plans that include them.</p>
+      <p class="how-note" style="margin-top:28px">Could you build pieces of this yourself? Sure. What you're paying for is the whole system built around your business and tested on your real past work, with ongoing updates on plans that include them.</p>
     </div>
   </section>
 
@@ -1595,25 +1624,12 @@ footer p{max-width:520px}
     <div class="wrap">
       <div class="head"><p class="label">Where to start</p><h2 id="routes-h">Start where it would make the biggest difference.</h2></div>
       <ul class="v2-routes">
-        <li class="v2-route"><p class="sit">You're a founder, and there are five or fewer of you.</p><div><h3>Starting out</h3><p class="what">A standardized version for founders getting started.</p></div><a class="arrow-link" href="#start">Start yours →</a></li>
+        <li class="v2-route"><p class="sit">You're a founder, and there are five or fewer of you.</p><div><h3>Starting out</h3><p class="what">A defined setup for founders and teams of up to five. You know exactly what's included and what it costs before we start, and it's built in your own account.</p></div><a class="arrow-link" href="#start">Start yours →</a></li>
         <li class="v2-route"><p class="sit">You have a bigger team, and too much still waits on you.</p><div><h3>Core</h3><p class="what">A chief of staff that knows your business, your day in one list, and one engine keeping a part of your business moving.</p></div><a class="arrow-link" href="#work">See it work →</a></li>
         <li class="v2-route"><p class="sit">There's a part of the business nobody has time for.</p><div><h3>Engines</h3><p class="what">One part of your business, like marketing or sales, kept moving with far less from you. Added one at a time.</p></div><a class="arrow-link" href="#engines">See how engines work →</a></li>
         <li class="v2-route"><p class="sit">You want a website you're proud to send people to.</p><div><h3>Websites</h3><p class="what">A new website, live in about 2 weeks. From $1,500, with your price in writing before we start.</p></div><a class="arrow-link" href="#websites">See examples →</a></li>
-        <li class="v2-route"><p class="sit">You're keeping track of a household.</p><div><h3>For parents</h3><p class="what">You ask about the school emails, the schedule and dinner, and it answers from your own email and calendar. $395 to set up, plus the monthly plan of the AI app it runs in, which you pay to the app.</p></div><a class="arrow-link" href="#parents">See what it does at home →</a></li>
       </ul>
-      <p class="v2-routes-foot">Not sure which fits? Tell us about your business or your household. You hear back within one business day.</p>
-    </div>
-  </section>
-
-  <section class="sec band">
-    <div class="wrap">
-      <div class="head"><p class="label">How it works</p><h2>Three steps, and we do the work</h2></div>
-      <ol class="how">
-        <li><span class="n">1</span><h3>We learn your business</h3><p>One conversation about how you work, plus the documents you already have.</p></li>
-        <li><span class="n">2</span><h3>We build and test it</h3><p>Set up in your own account and tested on your real work before you use it.</p></li>
-        <li><span class="n">3</span><h3>You use it. We get you started.</h3><p>Training for you and your team, plus ongoing updates on plans that include them.</p></li>
-      </ol>
-      <div class="v2-steps-foot"><p class="how-note">Planned timing: about 10 business days start to finish, and about 4 hours of your time, half of it that first conversation.</p><a class="arrow-link" href="#setup">See the 10 days →</a></div>
+      <div class="v2-routes-foot"><p><b>How an AI system gets set up:</b> we learn your business in one conversation, build and test it in your own account, and get you and your team started. Planned timing: about 10 business days start to finish, and about 4 hours of your time, half of it that first conversation. <a class="arrow-link" href="#setup">See the 10 days →</a></p><p>AI systems are priced in writing before we start, and nothing is paid until you sign. Not sure which fits? Tell us about your business. You hear back within one business day.</p></div>
     </div>
   </section>
 
@@ -1622,11 +1638,12 @@ footer p{max-width:520px}
       <div>
         <div class="head"><p class="label">At home</p><h2 id="home-parents-h">We build AI systems for busy parents too.</h2><p class="lede">If you're the one keeping track of the school emails, the practices, and the forms, we set up an AI system you can ask, and it answers from your own inbox and calendar.</p></div>
         <a class="btn" href="#parents">See what it does at home</a>
+        <p class="v2-price-note">$395 to set up. The AI app it runs in has its own monthly plan, which you pay directly.</p>
       </div>
       <ul class="v2-says" aria-label="Three situations a parent may recognize">
-        <li><span class="cap">Sunday night</span><p class="serif-say">I'm the only one who knows what's happening this week.</p></li>
-        <li><span class="cap">The school email</span><p class="serif-say">I found out about picture day the night before.</p></li>
-        <li><span class="cap">Dinner</span><p class="serif-say">It's 5 o'clock and I don't know what's for dinner.</p></li>
+        <li><span class="v2-note">Sunday night</span><p class="serif-say">I'm the only one who knows what's happening this week.</p></li>
+        <li><span class="v2-note">The school email</span><p class="serif-say">I found out about picture day the night before.</p></li>
+        <li><span class="v2-note">Dinner</span><p class="serif-say">It's 5 o'clock and I don't know what's for dinner.</p></li>
       </ul>
     </div>
   </section>
@@ -1875,7 +1892,7 @@ footer p{max-width:520px}
       <div class="head"><p class="label">One Engine, up close</p><h2>A Marketing Engine, built for one shop.</h2>
         <p class="lede">Cardinal &amp; Co. is a six-person men's shop and tailor. The shop is made up. The work is real.</p>
         <p class="demo-note"><span class="example-tag">Fictional</span><span>Elena owns it. You'll meet her shop on See it work too.</span></p></div>
-      <figure class="v2-shop-fig"><img class="ph" src="img/cardinal-fabric.jpg" width="760" height="760" alt="" loading="lazy"><img class="ph" src="img/cardinal-watch.jpg" width="1100" height="800" alt="" loading="lazy"><img class="ph" src="img/cardinal-green.jpg" width="1000" height="1000" alt="" loading="lazy"><figcaption class="cap">Stock photos standing in for the shop.</figcaption></figure>
+      <figure class="v2-shop-fig"><img class="ph" src="img/cardinal-fabric.jpg" width="760" height="760" alt="" loading="lazy"><img class="ph" src="img/cardinal-watch.jpg" width="1100" height="800" alt="" loading="lazy"><img class="ph" src="img/cardinal-green.jpg" width="1000" height="1000" alt="" loading="lazy"><figcaption class="v2-note">Stock photos standing in for the shop.</figcaption></figure>
       <ol class="en-chain">
         <li><span class="n">1</span><h3>Understands</h3><p>It works from what the shop actually sells, who buys it, how Elena writes, what's worked before and every correction she's made.</p><p class="en-ex">It knows the fall arrivals, the trunk show on the 26th, and that Elena never says “sale.”</p></li>
         <li><span class="n">2</span><h3>Researches</h3><p>It looks at what customers keep asking Elena, what's coming up for the shop this season, and what's worked before.</p><p class="en-ex">Twelve customers asked about fall wedding attire this month. That's a topic.</p></li>
@@ -2028,8 +2045,8 @@ footer p{max-width:520px}
 <div class="view" data-page="setup" hidden>
   <section class="page-top">
     <div class="wrap">
-      <div class="head"><p class="label">Setup · the planned process</p><h1 style="font-size:clamp(38px,5.6vw,64px)">10 business days. About 4 hours of yours.</h1></div>
-      <p class="lede v2-setup-lede">At the end you have a system set up in your own account, tested on your real past work, with you and your team trained to use it.</p>
+      <div class="head"><p class="label">Setup · the planned process</p><h1 style="font-size:clamp(38px,5.6vw,64px)">About 10 business days. About 4 hours of yours.</h1></div>
+      <p class="lede v2-setup-lede">At the end you have a system set up in your own account, tested on your real work, with you and your team trained to use it.</p>
       <ol class="timeline">
         <li><span class="day">Days 1 to 3</span><h3>Learn</h3><p>A short questionnaire and a recorded conversation about how your business runs.</p><span class="t">2 hours</span></li>
         <li><span class="day">Days 3 to 5</span><h3>Write it down</h3><p>We draft your playbook. You check it.</p><span class="t">45 min</span></li>
@@ -2073,8 +2090,8 @@ footer p{max-width:520px}
     <div class="wrap ws-top">
       <div class="hero-copy">
         <p class="label">Websites</p>
-        <h1 style="font-size:clamp(40px,6vw,72px)">A new website, live in about 2 weeks.</h1>
-        <p class="lede">Designed around your business and written with you, so it says what you'd say to a customer.</p>
+        <h1 style="font-size:clamp(40px,6vw,72px)">A website you're proud to send people to.</h1>
+        <p class="lede">A new website, live in about 2 weeks. Designed around your business and written with you, so it says what you'd say to a customer.</p>
         <p class="ws-price"><b>From $1,500</b> <span>with your price in writing before we start</span></p>
         <div class="btns"><a class="btn" href="#start/website">Start my website</a><a class="btn ghost" href="#websites/examples">See examples</a></div>
       </div>
@@ -2083,13 +2100,13 @@ footer p{max-width:520px}
           <div class="frame-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">tollmarkkb.com</span><span class="example-tag">Example</span></div>
           <div class="frame-view" aria-hidden="true"><div class="xs xs-t">
   <div class="top"><span class="logo">TOLLMARK<small>KITCHEN &amp; BATH</small></span><span>Kitchens</span><span>Baths</span><span>Our process</span><span>(847) 555-0142</span><span class="cta">Get an estimate</span></div>
-  <div class="hero"><div class="hero-l"><div><span class="tag">Remodeling on the North Shore</span><h1>Kitchens and baths, done right the first time.</h1><p class="lead">One crew from design to final walkthrough, a schedule you can count on, and one number to call.</p><div class="row"><span class="b1">Get an estimate</span><span class="b2">See our work</span></div></div><div class="facts"><div><b>Since 2009</b><span>Family-run</span></div><div><b>One crew</b><span>Start to finish</span></div><div><b>5 years</b><span>Workmanship warranty</span></div></div></div><div><img src="img/tollmark-hero.jpg" alt=""></div></div>
+  <div class="hero"><div class="hero-l"><div><span class="tag">Remodeling on the North Shore</span><h1>Kitchens and baths, done right the first time.</h1><p class="lead">One crew from design to final walkthrough, a schedule you can count on, and one number to call.</p><div class="row"><span class="b1">Get an estimate</span><span class="b2">See our work</span></div></div><div class="facts"><div><b>Since 2009</b><span>Family-run</span></div><div><b>One crew</b><span>Start to finish</span></div><div><b>5 years</b><span>Workmanship warranty</span></div></div></div><div><img loading="lazy" decoding="async" src="img/tollmark-hero.jpg" alt=""></div></div>
   <div class="towns"><span>Glenview</span><span>Northbrook</span><span>Wilmette</span><span>Winnetka</span><span>Highland Park</span><span>Deerfield</span></div>
   <div class="sec"><p class="eyebrow">What we build</p><h2 class="big">Three kinds of projects.<br>One standard.</h2>
-    <div class="svc"><div><div class="ph"><img src="img/tollmark-k2.jpg" alt=""></div><h3>Kitchens</h3><p>Layouts that work for how you cook, with cabinets, counters and lighting chosen together.</p><span>Kitchen projects</span></div><div><div class="ph"><img src="img/tollmark-bath2.jpg" alt=""></div><h3>Baths</h3><p>Primary suites, guest baths and powder rooms, from tile to the last fixture.</p><span>Bath projects</span></div><div><div class="ph"><img src="img/tollmark-k3.jpg" alt=""></div><h3>Whole floors</h3><p>When the kitchen leads into everything else, we plan the whole floor at once.</p><span>Larger remodels</span></div></div></div>
-  <div class="sec proc"><div class="ph"><img src="img/tollmark-reno.jpg" alt=""></div><div><p class="eyebrow">How it works</p><h2 class="big">No surprises,<br>start to finish.</h2>
+    <div class="svc"><div><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-k2.jpg" alt=""></div><h3>Kitchens</h3><p>Layouts that work for how you cook, with cabinets, counters and lighting chosen together.</p><span>Kitchen projects</span></div><div><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-bath2.jpg" alt=""></div><h3>Baths</h3><p>Primary suites, guest baths and powder rooms, from tile to the last fixture.</p><span>Bath projects</span></div><div><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-k3.jpg" alt=""></div><h3>Whole floors</h3><p>When the kitchen leads into everything else, we plan the whole floor at once.</p><span>Larger remodels</span></div></div></div>
+  <div class="sec proc"><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-reno.jpg" alt=""></div><div><p class="eyebrow">How it works</p><h2 class="big">No surprises,<br>start to finish.</h2>
     <div class="steps"><div><b>01</b><h4>Walkthrough</h4><p>We see the space, hear what you want and talk budget honestly.</p></div><div><b>02</b><h4>Design and a fixed price</h4><p>Drawings, materials and one number before anything starts.</p></div><div><b>03</b><h4>Build</h4><p>The same crew every day, and a Friday update every week.</p></div><div><b>04</b><h4>Final walkthrough</h4><p>We don't call it done until you do.</p></div></div></div></div>
-  <div class="work"><h2>Recent work</h2><div class="work-g"><figure><div class="ph"><img src="img/tollmark-kitchen.jpg" alt=""></div><figcaption><b>Glenview kitchen</b><span>Full remodel · 9 weeks</span></figcaption></figure><figure><div class="ph"><img src="img/tollmark-bath.jpg" alt=""></div><figcaption><b>Winnetka primary bath</b><span>Full remodel · 5 weeks</span></figcaption></figure></div></div>
+  <div class="work"><h2>Recent work</h2><div class="work-g"><figure><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-kitchen.jpg" alt=""></div><figcaption><b>Glenview kitchen</b><span>Full remodel · 9 weeks</span></figcaption></figure><figure><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-bath.jpg" alt=""></div><figcaption><b>Winnetka primary bath</b><span>Full remodel · 5 weeks</span></figcaption></figure></div></div>
   <div class="quote"><q>They finished the week they said they would, and the crew left it cleaner than they found it.</q><span>The Okafor family · Northbrook</span></div>
   <div class="est"><div><h2>Tell us about your project.</h2><p>We'll call you back within a day to set up a walkthrough.</p></div><div class="form"><span>Your name</span><span>Town</span><span>Phone</span><span>Kitchen, bath or both?</span><span class="w">What are you hoping to change?</span><span class="go">Request my estimate</span></div></div>
   <div class="xs-foot"><span>Tollmark Kitchen &amp; Bath · Northbrook, IL</span><span>(847) 555-0142</span></div>
@@ -2097,7 +2114,7 @@ footer p{max-width:520px}
 </div>
           <span class="frame-hint" aria-hidden="true">Hover to scroll the page</span>
         </div>
-        <div class="phone-frame" aria-hidden="true"><div class="frame-view"><div class="xs xs-t xs-tp"><div class="top"><span class="logo">TOLLMARK<small>KITCHEN &amp; BATH</small></span></div><div class="ph"><img src="img/tollmark-hero.jpg" alt=""></div><div class="hero-l"><span class="tag">North Shore remodeling</span><h1>Kitchens and baths, done right the first time.</h1><p class="lead">One crew from design to final walkthrough.</p><span class="b1">Get an estimate</span></div></div></div></div>
+        <div class="phone-frame" aria-hidden="true"><div class="frame-view"><div class="xs xs-t xs-tp"><div class="top"><span class="logo">TOLLMARK<small>KITCHEN &amp; BATH</small></span></div><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-hero.jpg" alt=""></div><div class="hero-l"><span class="tag">North Shore remodeling</span><h1>Kitchens and baths, done right the first time.</h1><p class="lead">One crew from design to final walkthrough.</p><span class="b1">Get an estimate</span></div></div></div></div>
       </div>
     </div>
   </section>
@@ -2117,14 +2134,17 @@ footer p{max-width:520px}
 
   <section class="sec">
     <div class="wrap">
-      <div class="head"><p class="label">What you get</p><h2>What's in every site we build</h2></div>
-      <ul class="pieces five">
-        <li><h3>Designed for your business</h3><p>Your style and your customers, not a theme with your logo swapped in.</p></li>
-        <li><h3>We write the words</h3><p>In your voice. You change anything that doesn't sound like you.</p></li>
-        <li><h3>Built for phones</h3><p>People look you up on their phones, so every page is built to work there first.</p></li>
-        <li><h3>Easy for customers to reach you</h3><p>A clear next step on every page and a contact form that sends inquiries to your email.</p></li>
-        <li class="limit"><h3><span class="hl">On your own web address</span></h3><p>Your business name, your domain. If you don't have one yet, we help you get it.</p></li>
-      </ul>
+      <div class="ws-do">
+        <div class="head"><p class="label">What a better site does</p><h2>It makes the most of the people who already find you.</h2>
+          <p class="lede">Your site's job is to help everyone who comes across your business understand what you do, trust you, and get in touch. Bringing in new people takes more than a website, and we'll be straight with you about that.</p></div>
+        <dl class="ws-ledger">
+          <div class="row"><dt>They get what you do right away</dt><dd>Designed for your business and your customers, not a theme with your logo swapped in.</dd></div>
+          <div class="row"><dt>It sounds like you</dt><dd>We write the words with you, and you change anything that's off.</dd></div>
+          <div class="row"><dt>It works on a phone</dt><dd>Every page is built for phones first, since that's where people often check you out.</dd></div>
+          <div class="row"><dt>Reaching you is one step</dt><dd>A clear next step on every page, and a contact form that sends inquiries to your email.</dd></div>
+          <div class="row"><dt>It's yours</dt><dd>On your own web address. If you don't have one yet, we help you get it.</dd></div>
+        </dl>
+      </div>
     </div>
   </section>
 
@@ -2137,13 +2157,13 @@ footer p{max-width:520px}
           <div class="frame-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">tollmarkkb.com</span><span class="example-tag">Example</span></div>
           <div class="frame-view" aria-hidden="true"><div class="xs xs-t">
   <div class="top"><span class="logo">TOLLMARK<small>KITCHEN &amp; BATH</small></span><span>Kitchens</span><span>Baths</span><span>Our process</span><span>(847) 555-0142</span><span class="cta">Get an estimate</span></div>
-  <div class="hero"><div class="hero-l"><div><span class="tag">Remodeling on the North Shore</span><h1>Kitchens and baths, done right the first time.</h1><p class="lead">One crew from design to final walkthrough, a schedule you can count on, and one number to call.</p><div class="row"><span class="b1">Get an estimate</span><span class="b2">See our work</span></div></div><div class="facts"><div><b>Since 2009</b><span>Family-run</span></div><div><b>One crew</b><span>Start to finish</span></div><div><b>5 years</b><span>Workmanship warranty</span></div></div></div><div><img src="img/tollmark-hero.jpg" alt=""></div></div>
+  <div class="hero"><div class="hero-l"><div><span class="tag">Remodeling on the North Shore</span><h1>Kitchens and baths, done right the first time.</h1><p class="lead">One crew from design to final walkthrough, a schedule you can count on, and one number to call.</p><div class="row"><span class="b1">Get an estimate</span><span class="b2">See our work</span></div></div><div class="facts"><div><b>Since 2009</b><span>Family-run</span></div><div><b>One crew</b><span>Start to finish</span></div><div><b>5 years</b><span>Workmanship warranty</span></div></div></div><div><img loading="lazy" decoding="async" src="img/tollmark-hero.jpg" alt=""></div></div>
   <div class="towns"><span>Glenview</span><span>Northbrook</span><span>Wilmette</span><span>Winnetka</span><span>Highland Park</span><span>Deerfield</span></div>
   <div class="sec"><p class="eyebrow">What we build</p><h2 class="big">Three kinds of projects.<br>One standard.</h2>
-    <div class="svc"><div><div class="ph"><img src="img/tollmark-k2.jpg" alt=""></div><h3>Kitchens</h3><p>Layouts that work for how you cook, with cabinets, counters and lighting chosen together.</p><span>Kitchen projects</span></div><div><div class="ph"><img src="img/tollmark-bath2.jpg" alt=""></div><h3>Baths</h3><p>Primary suites, guest baths and powder rooms, from tile to the last fixture.</p><span>Bath projects</span></div><div><div class="ph"><img src="img/tollmark-k3.jpg" alt=""></div><h3>Whole floors</h3><p>When the kitchen leads into everything else, we plan the whole floor at once.</p><span>Larger remodels</span></div></div></div>
-  <div class="sec proc"><div class="ph"><img src="img/tollmark-reno.jpg" alt=""></div><div><p class="eyebrow">How it works</p><h2 class="big">No surprises,<br>start to finish.</h2>
+    <div class="svc"><div><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-k2.jpg" alt=""></div><h3>Kitchens</h3><p>Layouts that work for how you cook, with cabinets, counters and lighting chosen together.</p><span>Kitchen projects</span></div><div><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-bath2.jpg" alt=""></div><h3>Baths</h3><p>Primary suites, guest baths and powder rooms, from tile to the last fixture.</p><span>Bath projects</span></div><div><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-k3.jpg" alt=""></div><h3>Whole floors</h3><p>When the kitchen leads into everything else, we plan the whole floor at once.</p><span>Larger remodels</span></div></div></div>
+  <div class="sec proc"><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-reno.jpg" alt=""></div><div><p class="eyebrow">How it works</p><h2 class="big">No surprises,<br>start to finish.</h2>
     <div class="steps"><div><b>01</b><h4>Walkthrough</h4><p>We see the space, hear what you want and talk budget honestly.</p></div><div><b>02</b><h4>Design and a fixed price</h4><p>Drawings, materials and one number before anything starts.</p></div><div><b>03</b><h4>Build</h4><p>The same crew every day, and a Friday update every week.</p></div><div><b>04</b><h4>Final walkthrough</h4><p>We don't call it done until you do.</p></div></div></div></div>
-  <div class="work"><h2>Recent work</h2><div class="work-g"><figure><div class="ph"><img src="img/tollmark-kitchen.jpg" alt=""></div><figcaption><b>Glenview kitchen</b><span>Full remodel · 9 weeks</span></figcaption></figure><figure><div class="ph"><img src="img/tollmark-bath.jpg" alt=""></div><figcaption><b>Winnetka primary bath</b><span>Full remodel · 5 weeks</span></figcaption></figure></div></div>
+  <div class="work"><h2>Recent work</h2><div class="work-g"><figure><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-kitchen.jpg" alt=""></div><figcaption><b>Glenview kitchen</b><span>Full remodel · 9 weeks</span></figcaption></figure><figure><div class="ph"><img loading="lazy" decoding="async" src="img/tollmark-bath.jpg" alt=""></div><figcaption><b>Winnetka primary bath</b><span>Full remodel · 5 weeks</span></figcaption></figure></div></div>
   <div class="quote"><q>They finished the week they said they would, and the crew left it cleaner than they found it.</q><span>The Okafor family · Northbrook</span></div>
   <div class="est"><div><h2>Tell us about your project.</h2><p>We'll call you back within a day to set up a walkthrough.</p></div><div class="form"><span>Your name</span><span>Town</span><span>Phone</span><span>Kitchen, bath or both?</span><span class="w">What are you hoping to change?</span><span class="go">Request my estimate</span></div></div>
   <div class="xs-foot"><span>Tollmark Kitchen &amp; Bath · Northbrook, IL</span><span>(847) 555-0142</span></div>
@@ -2154,16 +2174,16 @@ footer p{max-width:520px}
         <article><div class="frame scrolls" role="img" aria-label="Example: Marlowe Events homepage, soft and editorial, with wedding photography, planning options, real weddings and a Check your date form." tabindex="0">
           <div class="frame-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">marlowe-events.com</span><span class="example-tag">Example</span></div>
           <div class="frame-view" aria-hidden="true"><div class="xs xs-m">
-  <div class="hero"><img src="img/marlowe-hero.jpg" alt="">
+  <div class="hero"><img loading="lazy" decoding="async" src="img/marlowe-hero.jpg" alt="">
     <div class="nav"><div class="l"><span>Planning</span><span>Weddings</span><span>Journal</span></div><div class="logo">MARLOWE</div><div class="r"><span>About</span><span class="pill">Check your date</span></div></div>
     <div class="hero-txt"><p class="k">Wedding planning &amp; design · Chicago and beyond</p><h1>Weddings that feel like <em>the two of you.</em></h1><span class="btn-m">Check your date</span></div>
   </div>
-  <div class="intro"><div><h2>We take on a small number of weddings each year, so yours gets all of us.</h2><p>Full planning, design and a calm wedding day, from the first venue tour to the last dance.</p></div><div class="duo"><div><img src="img/marlowe-table.jpg" alt=""></div><div><img src="img/marlowe-couple.jpg" alt=""></div></div></div>
+  <div class="intro"><div><h2>We take on a small number of weddings each year, so yours gets all of us.</h2><p>Full planning, design and a calm wedding day, from the first venue tour to the last dance.</p></div><div class="duo"><div><img loading="lazy" decoding="async" src="img/marlowe-table.jpg" alt=""></div><div><img loading="lazy" decoding="async" src="img/marlowe-couple.jpg" alt=""></div></div></div>
   <div class="sec center" style="padding-top:20px"><p class="k2">How we work with you</p><h2 class="s">Three ways to plan with us</h2>
     <div class="svc"><div><h3>Full planning</h3><p>Every vendor, every detail, every decision, from the moment you say yes.</p></div><div><h3>Partial planning</h3><p>You've started. We take it from here and bring it all together.</p></div><div><h3>Wedding management</h3><p>The last two months and the whole day, so you can be a guest at your own wedding.</p></div></div></div>
-  <div class="wide"><img src="img/marlowe-field.jpg" alt=""><div><h2>Every wedding starts with a conversation.</h2><p>Tell us where you're dreaming of and when. We'll tell you what's possible.</p></div></div>
+  <div class="wide"><img loading="lazy" decoding="async" src="img/marlowe-field.jpg" alt=""><div><h2>Every wedding starts with a conversation.</h2><p>Tell us where you're dreaming of and when. We'll tell you what's possible.</p></div></div>
   <div class="sec"><p class="k2">Real weddings</p><h2 class="s">Recently</h2>
-    <div class="gal"><figure><div><img src="img/marlowe-florals.jpg" alt=""></div><figcaption><span>Stonebridge Farm</span>Ana and Theo</figcaption></figure><figure><div><img src="img/marlowe-dinner.jpg" alt=""></div><figcaption><span>Lake Geneva</span>Leah and Sam</figcaption></figure><figure><div><img src="img/marlowe-table.jpg" alt=""></div><figcaption><span>The Drake</span>Mia and Jordan</figcaption></figure></div></div>
+    <div class="gal"><figure><div><img loading="lazy" decoding="async" src="img/marlowe-florals.jpg" alt=""></div><figcaption><span>Stonebridge Farm</span>Ana and Theo</figcaption></figure><figure><div><img loading="lazy" decoding="async" src="img/marlowe-dinner.jpg" alt=""></div><figcaption><span>Lake Geneva</span>Leah and Sam</figcaption></figure><figure><div><img loading="lazy" decoding="async" src="img/marlowe-table.jpg" alt=""></div><figcaption><span>The Drake</span>Mia and Jordan</figcaption></figure></div></div>
   <div class="quote"><q>We didn't think about a single detail on the day. We just got to be there.</q><span>Hannah and James · Stonebridge Farm</span></div>
   <div class="date"><h2>Is your date still open?</h2><div class="row"><span>Your names</span><span>Wedding date</span><span class="go">Check your date</span></div></div>
   <div class="xs-foot"><span>MARLOWE · Wedding planning &amp; design</span><span>Chicago, IL</span></div>
@@ -2175,12 +2195,12 @@ footer p{max-width:520px}
           <div class="frame-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">cardinalandco.com</span><span class="example-tag">Example</span></div>
           <div class="frame-view" aria-hidden="true"><div class="xs xs-c">
   <div class="top"><nav><span>Made to measure</span><span>Ready to wear</span></nav><span class="logo">Cardinal &amp; Co.</span><nav><span>Visit</span><span>Book a fitting</span></nav></div>
-  <div class="hero"><div class="hero-l"><div><p class="num">Fall collection</p><h1 style="margin-top:22px">Made to measure. <em>Ready in a week.</em></h1><p class="lead">Suits and sport coats cut for you in the shop, from cloth you choose in person.</p><span class="b">Book a fitting</span></div><div class="hours"><span>Tue to Sat, 10 to 6</span><span>Elm Street</span></div></div><div><img src="img/cardinal-hero.jpg" alt=""></div></div>
-  <div class="band"><div class="txt"><h2>Four mills. One fitting room.</h2><p>Touch the cloth, see it in daylight, and leave knowing exactly what you ordered.</p><span class="lnk">The fabrics</span></div><div><img src="img/cardinal-fabric.jpg" alt=""></div><div><img src="img/cardinal-green.jpg" alt=""></div></div>
+  <div class="hero"><div class="hero-l"><div><p class="num">Fall collection</p><h1 style="margin-top:22px">Made to measure. <em>Ready in a week.</em></h1><p class="lead">Suits and sport coats cut for you in the shop, from cloth you choose in person.</p><span class="b">Book a fitting</span></div><div class="hours"><span>Tue to Sat, 10 to 6</span><span>Elm Street</span></div></div><div><img loading="lazy" decoding="async" src="img/cardinal-hero.jpg" alt=""></div></div>
+  <div class="band"><div class="txt"><h2>Four mills. One fitting room.</h2><p>Touch the cloth, see it in daylight, and leave knowing exactly what you ordered.</p><span class="lnk">The fabrics</span></div><div><img loading="lazy" decoding="async" src="img/cardinal-fabric.jpg" alt=""></div><div><img loading="lazy" decoding="async" src="img/cardinal-green.jpg" alt=""></div></div>
   <div class="sec"><p class="k3">Made to measure</p><h2 class="s">Four visits. <em>One suit that's yours.</em></h2>
     <div class="steps"><div><b>i.</b><h4>Measure</h4><p>Thirty measurements and a few questions about how you wear a suit.</p></div><div><b>ii.</b><h4>Choose</h4><p>Cloth, lining, lapels and buttons, picked by hand in the shop.</p></div><div><b>iii.</b><h4>Fit</h4><p>A first fitting to get the shoulders and length exactly right.</p></div><div><b>iv.</b><h4>Collect</h4><p>Pressed, finished and ready in a week from your final fitting.</p></div></div></div>
   <div class="sec" style="padding-top:0"><p class="k3">The fall lookbook</p><h2 class="s">Worn well</h2>
-    <div class="look"><figure><div class="ph"><img src="img/cardinal-blue.jpg" alt=""></div><figcaption><b>The Haverly</b><span>Navy wool, two button</span></figcaption></figure><figure><div class="ph"><img src="img/cardinal-street.jpg" alt=""></div><figcaption><b>The Ashby</b><span>Olive, double breasted</span></figcaption></figure><figure><div class="ph"><img src="img/cardinal-watch.jpg" alt=""></div><figcaption><b>The details</b><span>Hand-finished, in the shop</span></figcaption></figure></div></div>
+    <div class="look"><figure><div class="ph"><img loading="lazy" decoding="async" src="img/cardinal-blue.jpg" alt=""></div><figcaption><b>The Haverly</b><span>Navy wool, two button</span></figcaption></figure><figure><div class="ph"><img loading="lazy" decoding="async" src="img/cardinal-street.jpg" alt=""></div><figcaption><b>The Ashby</b><span>Olive, double breasted</span></figcaption></figure><figure><div class="ph"><img loading="lazy" decoding="async" src="img/cardinal-watch.jpg" alt=""></div><figcaption><b>The details</b><span>Hand-finished, in the shop</span></figcaption></figure></div></div>
   <div class="visit"><div class="l"><p class="k3">Visit</p><h2 class="s">Come in. Try it on.</h2><dl><dt>Address</dt><dd>847 Elm Street</dd><dt>Hours</dt><dd>Tuesday to Saturday, 10 to 6</dd><dt>Fittings</dt><dd>By appointment, 45 minutes</dd></dl><span class="b" style="align-self:flex-start">Book a fitting</span></div><div class="map"></div></div>
   <div class="xs-foot"><span>Cardinal &amp; Co. · Made to measure</span><span>847 Elm Street</span></div>
 </div>
@@ -2233,7 +2253,7 @@ footer p{max-width:520px}
 
   <section class="cta-band">
     <div class="wrap">
-      <div><h2>Ready for a website you're proud to send people to?</h2><p class="fine">Tell us about your business. You hear back within one business day.</p></div>
+      <div><h2>Start with one conversation about your business.</h2><p class="fine">A short form, and you hear back within one business day.</p></div>
       <a class="btn on-dark" href="#start/website">Start my website</a>
     </div>
   </section>
